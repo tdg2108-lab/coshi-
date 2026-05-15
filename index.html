@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <link href="Style.css" rel="stylesheet">
+    <link href="JavaScript.js" rel="javaScript.js" />
+    <script src="JavaScript.js"></script>
+</head>
+
+<body>
+    <div id="loader">
+        <div class="loader-text" style="color:white">welcome to isreal</div>
+    </div>
+
+
+    <header>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showPage('home'); return false;">דף הבית</a></li>
+            <li><a href="#" onclick="showPage('history'); return false;">היסטוריית המלחמות של מדינת ישראל</a></li>
+            <li><a herf="#" onclick="showPage('jeru'); return false; " style="cursor: pointer"> עיר הבירה של ישראל וההיסטוריה שלה </a></li>
+        </ul>
+    </header>
+
+    <div id="home-page" class="page active" style="display: block;">
+
+        <center>
+            <div class="title-container">
+                <div class="title">
+                    <div id="title1" style="color: rgba(165, 180, 252, 0.7);">ערים עיקריות בישראל</div>
+                </div>
+            </div>
+        </center>
+        <div class="cards-container">
+            <div class="card" style="margin-top: 30px;">
+                <h3>Petah Tikva</h3>
+                <p>
+                    The imaginary city
+                </p>
+                <button id="newlevel2" onclick="goToNextPage2()">about petah tikva</button>
+
+            </div>
+
+            <div class="card" style="margin-top: 30px;">
+                <h3>Jerusalem</h3>
+                <p>The capital of the State of Israel</p>
+                <button id="newlevel" onclick="goToNextPage()">about jerusalem</button>
+            </div>
+
+            <div class="card" style="margin-top: 30px;">
+                <h3>tel aviv</h3>
+                <p>The city of Israel</p>
+                <button id="newlevel" onclick="goToNextPage3()">about tel aviv</button>
+            </div>
+            <div class="card" style="margin-top: 30px;">
+                <h3> Eilat</h3>
+                <p>Tourist and resort city</p>
+                <button id="newlevel" onclick="goToNextPage5()">about Eilat</button>
+            </div>
+
+
+            <div class="card" style="margin-top: 30px;">
+                <h3>Rishon LeZion</h3>
+                <p>theres no a lot to say</p>
+                <button id="newlevel" onclick="goToNextPage6()">about Rizon leZion</button>
+            </div>
+
+        </div>
+
+        <style>
+            table {
+                width: 60%;
+                border-collapse: collapse;
+                margin: 20px auto;
+                font-family: sans-serif;
+            }
+
+            th, td {
+                border: 1px solid #ccc;
+                padding: 12px;
+                text-align: center;
+            }
+
+            th {
+                color: #000000;
+            }
+
+            tr:nth-child(even) {
+                color: #ffffff;
+            }
+        </style>
+
+
+        <h1 style="text-align: center; margin-right: 500px;">top 3 citys in isreal</h1>
+        <div id="container" style="margin-right: 500px;"></div>
+
+
+    </div>
+
+    <div id="history-page" class="page" style="display: none;">
+       
+                <h1 style="color: white; text-align: center; margin-top: 100px; margin-bottom: 100px; animation: pulse1 2s infinite; font-size: 40px; background-color: #333; color: rgba(165, 180, 252, 0.7)" >   היסטוריית המלחמות של מדינת ישראל</h1>
+                <p style="color: white; text-align: center;"></p>
+
+
+            <div class="cards-container">
+
+
+                <div class=" card">
+                    <h1> Israel's War of Independence</h1>
+
+                    <button id="newlevel" onclick="history4()" ;> about Israel's War of Independence</button>
+                </div>
+
+                <div class=" card">
+                    <h1>Six-Day War</h1>
+
+                    <button id="newlevel" onclick="history3()"> about Six-Day War</button>
+                </div>
+
+                <div class=" card">
+                    <h1>about Yom Kippur War</h1>
+
+                    <button id="newlevel" onclick="history2()"> about Yom Kippur War</button>
+                </div>
+
+                <div class=" card">
+                    <h1>  First Lebanon War</h1>
+
+                    <button id="newlevel" onclick="history()"> about First Lebanon War</button>
+                </div>
+            </div>
+        </div>
+    <div id="jeru-page" class="page" style="display: none;">
+
+
+        <h1 style="color: white; text-align: center; margin-top: 100px; font-size:80px; animation:pulse1 2s infinite"> jerusalem</h1>
+        <p style="color: white; text-align: center; margin-right: 1000px">
+
+            1. The Biblical Foundation (c. 1000 BCE)
+            The connection began when King David conquered Jerusalem and made it the capital of the United Kingdom of Israel. His son, King Solomon, built the First Temple on Mount Moriah (the Temple Mount).
+
+            This established Jerusalem not just as a political center, but as the spiritual "heart" of the Jewish people.
+        </p>
+
+        <p style="color: white; text-align: center; margin-right: 1000px">
+
+            2. The Second Temple and the Western Wall (515 BCE – 70 CE)
+            The Western Wall (HaKotel HaMa'aravi) that we see today is actually a remnant of the Second Temple period.
+
+            Herod’s Expansion: King Herod the Great renovated the Temple and built massive retaining walls to support the plaza above.
+            The Western Wall is a portion of the western retaining wall.
+
+            The Destruction: In 70 CE, the Romans destroyed the Temple
+            , but the Western Wall remained standing. Since it was the closest point to the "Holy of Holies" (the most sacred part of the Temple),
+            it became the focus of Jewish prayer for centuries.
+        </p>
+
+
+
+
+        <p style="color: white; text-align: center; margin-right: 1000px">
+            3. The Long Exile and the "Lament" (70 CE – 1917)
+            During the nearly 2,000 years that Jews were in exile, the Western Wall became a symbol of longing.
+
+            The Name "Wailing Wall": For a long time, Europeans called it the "Wailing Wall"
+            because they saw Jews coming there to weep over the destruction of their Temple and the loss of their homeland.
+
+            Continuous Presence: Despite various rulers (Byzantines, Muslims,
+            Crusaders, Ottomans) restricting access, Jews always tried to live in Jerusalem to be near the Wall.
+
+        </p>
+        <p style="color: white; text-align: center; margin-right: 1000px">
+            4. The British Mandate and the Struggle (1917 – 1948)
+            As the Zionist movement grew, the Western Wall became a flashpoint for national identity.
+
+            The 1929 Riots: Tensions over Jewish prayer rights at the Wall led to major outbreaks of violence.
+
+            The Shofar Ban: The British forbade Jews from blowing the Shofar at the Wall, leading to many brave young Jews being arrested for doing so as an act of national defiance.
+        </p>
+
+        <p style="color: white; text-align: center; margin-right: 1000px">
+
+            5. 1948 to 1967: The Missing Years
+            During the 1948 War of Independence, the Old City fell to the Jordanian Arab Legion.
+
+            No Access: For 19 years (1948–1967), Jews were completely barred from visiting the Western Wall, despite the armistice agreements.
+            Many Jews would climb Mount Zion just to look at the Old City from a distance.
+        </p>
+
+
+        <p style="color: white; text-align: center; margin-right: 1000px">
+
+            6. The 1967 Reunification: "The Temple Mount is in Our Hands"
+            During the Six-Day War, Israeli paratroopers reached the Western Wall.
+
+            The Moment of Impact: On June 7, 1967, the famous radio broadcast "Har HaBayit BeYadeinu" (The Temple Mount is in our hands) changed Israeli history.
+
+            National Symbol: Since then, the Western Wall Plaza has become a site for national ceremonies, swearing-in of IDF soldiers,
+            and a place where millions of people from all over the world place notes in the stones.
+        </p>
+
+
+
+
+        <p style="color: white; text-align: center; margin-right: 1000px">
+
+            7. Archaeological Connection
+            Archaeology has proven the Jewish link to the Wall:
+
+            The Western Wall Tunnels: Excavations have revealed massive stones from the Herodian era deep underground, showing the full scale of the ancient structure.
+
+            Inscriptions: Hebrew inscriptions and artifacts found nearby (like the "To the Place of Trumpeting" stone) confirm the site's function in Jewish ritual life 2,000 years ago.
+
+            Do you want to know more about the archaeological discoveries in the Western Wall Tunnels?
+        </p>
+
+
+       <img src="nigfdg/pi dyd.png" style="margin-left:1000px" />
+      
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        // השורה הזו מוצאת את ה-loader בתוך ה-HTML ושומרת אותו במשתנה
+        const loader = document.getElementById('loader');
+
+        // אנו מקשיבים לאירוע 'load' - זה קורה כשכל התמונות, הסקריפטים והעיצובים נטענו סופית
+        window.addEventListener('load', () => {
+
+            // setTimeout מאפשר לנו להוסיף השהייה מלאכותית
+            setTimeout(() => {
+                if (loader) {
+                    loader.style.opacity = '0'; // משנה את השקיפות ל-0 (האנימציה מה-CSS תהפוך את זה לחלק)
+
+                    // מחכים עוד חצי שנייה (זמן האנימציה) ואז מעלימים לגמרי מהתצוגה
+                    setTimeout(() => {
+                        loader.style.display = 'none'; // מוציא את האלמנט מהדף כדי שלא יפריע ללחוץ על כפתורים
+                    }, 500);
+                }
+            }, 1200); // 1.2 שניות של המתנה כדי שהמשתמש יספיק לראות את הטקסט
+        });
+
+        function showPage(pageId) {
+
+            const home = document.getElementById('home-page');
+            const history = document.getElementById('history-page');
+            const jeru = document.getElementById('jeru-page');
+
+            if (pageId === 'history') {
+                home.style.display = 'none';
+                history.style.display = 'block';
+                jeru.style.display = 'none'
+            } else if (pageId === 'home') {
+                home.style.display = 'block';
+                history.style.display = 'none';
+                jeru.style.display = 'none'
+            } else  {
+
+                home.style.display = 'none';
+                history.style.display = 'none';
+                jeru.style.display = 'block'
+            }
+
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        const data = [
+            { name: "בסביבות המיליון", city: "ירושלים" },
+            { name: "בסביבות 500 אלף", city: "תל אביב יפו" },
+            { name: " לבסיבות 300 אלף", city: "חיפה" },
+
+        ];
+
+        const container = document.getElementById('container');
+        const table = document.createElement('table');
+
+
+        const headerRow = document.createElement('tr');
+        const keys = Object.keys(data[0]);
+        keys.forEach(key => {
+            const th = document.createElement('th');
+
+            if (key === 'name') th.textContent = ' מספר האנשים בעיר';
+
+            else if (key === 'city') th.textContent = 'שם העיר';
+            headerRow.appendChild(th);
+        });
+
+        table.appendChild(headerRow);
+
+
+        data.forEach(item => {
+            const row = document.createElement('tr');
+            Object.values(item).forEach(val => {
+                const td = document.createElement('td');
+                td.textContent = val;
+                row.appendChild(td);
+            });
+            table.appendChild(row);
+        });
+
+        container.appendChild(table);
+    </script>
+
+
+    <div id="זכויותשמורות">כל הזכויות שמורות לvertexpearl</div>
+
+</body>
+</html>
